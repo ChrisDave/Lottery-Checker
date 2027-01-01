@@ -22,11 +22,9 @@ while True:
                 stake = int(input("enter your stake amount: "))
                 
                 option1answer = stake * 2
-                
-                print("Your stake amount for the numbers " + str(number1) + " and " + str(number2) + " is GHS " + str(option1answer))
+                print("Your stake amount for the numbers " + str(number1)+ " and " + str(number2) + " is GHS " + str(option1answer))
                 
                 win_amount = option1answer * 240
-                
                 print("And your total WIN amount for the numbers "+ str(number1) + " and " + str(number2) + " will be GHS " + str(win_amount))
 
         elif num == 2:
@@ -38,11 +36,15 @@ while True:
 
                 stake = int(input("enter your stake amount: "))
 
-                option2answer = stake * 3
-                print("Your stake amount for the numbers " + str(number1)+ " ," + str(number2) + " and " + str(number3)+ " is GHS " + str(option2answer))
+                option2Lines = stake * (stake - 1) / 2
+                option2Lines = option1answer * 2
 
-                win_amount = option2answer * 240
-                print("And your total WIN amount for the numbers "+ str(number1) + "," + str(number2) + " and " + str(number3) + " will be GHS " + str(win_amount))
+                print("Your stake amount of GHS " + stake + " will be " + option1answer + " lines per stake!")
+                confirm = input("Do you confirm? [Y/N]?")
+
+                if confirm == "Y" or "y":
+                        continue
+
 
         else:
                 print("You selected the third option - Five Random Numbers! ")
@@ -53,7 +55,7 @@ while True:
                 number4 = int(input("enter fourth(4) number: "))
                 number5 = int(input("enter fifth(5) number: "))
         
-                stake = int(input("enter your stake amount: "))
+                stake = int(input("enter your stake amount: ")) 
 
         
                 option3answer = stake * 10
