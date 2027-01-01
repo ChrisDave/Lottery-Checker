@@ -7,7 +7,7 @@ while True:
 
         print("1. Two(2) Sure")
         print("2. Three(3) Direct")
-        print("3. Five(5) Numbers")
+        print("3. Five(5) Direct")
         
         print("Select your option: ")
         
@@ -36,14 +36,18 @@ while True:
 
                 stake = int(input("enter your stake amount: "))
 
-                option2Lines = stake * (stake - 1) / 2
-                option2Lines = option1answer * 2
+                option2Lines = int()
+                option2Lines = 3 * (3 - 1) / 2
+                option2answer = int(stake) * int(option2Lines)
 
-                print("Your stake amount of GHS " + stake + " will be " + option1answer + " lines per stake!")
+                print("Your stake amount of GHS " + str(stake) + " generates to " + str(option2Lines) + " lines per stake!, which is " +" GHS "+ str(option2answer))
+                
                 confirm = input("Do you confirm? [Y/N]?")
 
                 if confirm == "Y" or "y":
-                        continue
+
+                        win_amount = option2answer * 2100
+                        print("Your total WIN amount for the numbers "+ str(number1) + "," + str(number2) + " and "+ str(number3) + " will be GHS " + str(win_amount))
 
 
         else:
@@ -61,7 +65,7 @@ while True:
                 option3answer = stake * 10
                 print("Your stake amount for the numbers " + str(number1)+ "," + str(number2) + "," + str(number3) + "," + str(number4) + " and " + str(number5) + " is GHS " + str(option3answer))
         
-                win_amount = option3answer * 240
+                win_amount = option3answer * 44000
                 print("And your total WIN amount for the numbers "+ str(number1) + "," + str(number2) + ","+ str(number3) + "," + str(number4) + " and " + str(number5) + " will be GHS " + str(win_amount))
 
 print(" ")
